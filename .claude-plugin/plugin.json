@@ -1,6 +1,6 @@
 {
   "name": "learning-brain",
-  "description": "Evidence-grounded learning design — bundles the Learning Brain (32 tools) and ELT Brain (25 tools) MCP servers plus workflow skills for designing courses, modules, objectives, MCQs, assessments, audits, live sessions, and ELT materials. Each skill enforces elicit-first, audit-always orchestration.",
+  "description": "Evidence-grounded learning design — bundles the Learning Brain (32 tools) and ELT Brain (27 tools) MCP servers plus a workflow skill for designing courses, modules, objectives, MCQs, assessments, audits, live sessions, and ELT materials. The skill enforces elicit-first, audit-always orchestration.",
   "version": "0.2.0",
   "author": {
     "name": "Laurie Harrison",
